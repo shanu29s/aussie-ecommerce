@@ -4,7 +4,7 @@
  */
 
 const img = (id, extra = '') =>
-  `https://images.unsplash.com/photo-${id}?w=800&q=80${extra}`;
+  `https://images.unsplash.com/photo-${id}?w=800&q=80&auto=format&fit=crop${extra}`;
 
 const toSlug = (title) =>
   title
@@ -61,8 +61,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1544244015-0df4b3ffc6b0'),
-      img('1561154464-82e9adf32764'),
-      img('1633265486064-086b219458ec'),
+      img('1505740420928-5e560c06d30e'),
+      img('1527864550417-7fd91fda51b7'),
     ],
   }),
   product({
@@ -80,8 +80,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1505740420928-5e560c06d30e'),
-      img('1484704849700-f032a568e944'),
-      img('1583394838336-acd977736f90'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1527864550417-7fd91fda51b7'),
     ],
   }),
   product({
@@ -96,7 +96,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Anker',
     tags: ['powerbank', 'charging', 'portable'],
-    images: [img('1609091838523-d2e9abb005d9'), img('1625948514771-834ca8c8e0c8')],
+    images: [img('1609091838523-d2e9abb005d9'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Logitech MX Master 3S Mouse',
@@ -110,7 +110,7 @@ const seedProducts = [
     rating: 4.7,
     brand: 'Logitech',
     tags: ['mouse', 'wireless', 'office'],
-    images: [img('1527864550417-7fd91fda51b7'), img('1615662864729-90f43e0e5e1c')],
+    images: [img('1527864550417-7fd91fda51b7'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Hisense 55" UHD 4K Smart TV',
@@ -127,8 +127,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1593359744-617612e202e8'),
-      img('1579495543369-3f021a6d1d4a'),
-      img('1461151304267-38535e780c79'),
+      img('1505740420928-5e560c06d30e'),
+      img('1544244015-0df4b3ffc6b0'),
     ],
   }),
   product({
@@ -143,7 +143,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Garmin',
     tags: ['smartwatch', 'fitness', 'gps'],
-    images: [img('1523275335684-37898b6baf30'), img('1579586337278-3befc40db375')],
+    images: [img('1523275335684-37898b6baf30'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Fashion (6) ———
@@ -162,8 +162,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1596755090534-7c870a8b1e8c'),
-      img('1622445276667-b412d6aee6b2'),
-      img('1507003211169-0b1dd7228f2d'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -181,8 +181,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1595777453413-55c7a0c4b5b0'),
-      img('1515372039744-b8f02a3ae446'),
-      img('1496747610176-4132228b31b2'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -197,7 +197,7 @@ const seedProducts = [
     rating: 4.3,
     brand: 'Cotton On',
     tags: ['jeans', 'denim', 'womens'],
-    images: [img('1542272604-787c683553e8'), img('1541099649105-f69ad21f3246')],
+    images: [img('1542272604-787c683553e8'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Patagonia Better Sweater Fleece',
@@ -211,7 +211,7 @@ const seedProducts = [
     rating: 4.8,
     brand: 'Patagonia',
     tags: ['fleece', 'jacket', 'outdoor'],
-    images: [img('1551028719-00167b16eac5'), img('1434389676629-aa8d5c0e5c0a')],
+    images: [img('1551028719-00167b16eac5'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Bardot Satin Slip Skirt',
@@ -225,7 +225,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Bardot',
     tags: ['skirt', 'satin', 'evening'],
-    images: [img('1583499712210-7b9e1a7b1c0e'), img('1509633799198-545e436e37fb')],
+    images: [img('1583499712210-7b9e1a7b1c0e'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'RM Williams Henley Tee',
@@ -239,7 +239,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'RM Williams',
     tags: ['tee', 'cotton', 'mens'],
-    images: [img('1521572163474-6864f9cf17ab'), img('1620799140408-edc6dcb6d633')],
+    images: [img('1521572163474-6864f9cf17ab'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Shoes (6) ———
@@ -258,8 +258,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1542291026-7eec264c27ff'),
-      img('1606107557012-7b9e1a7b1c0e'),
-      img('1595950653102-6c9ebe24f8bd'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -278,7 +278,7 @@ const seedProducts = [
     images: [
       img('1549298916-b41d501d3772'),
       img('1544244015-0df4b3ffc6b0'),
-      img('1638247021163-7b9e1a7b1c0e'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -293,7 +293,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Havaianas',
     tags: ['sandals', 'summer', 'beach'],
-    images: [img('1603487748937-0b9e1a7b1c0e'), img('1543163521-1bf539c55dfb')],
+    images: [img('1603487748937-0b9e1a7b1c0e'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Adidas Ultraboost Light',
@@ -307,7 +307,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Adidas',
     tags: ['sneakers', 'adidas', 'lifestyle'],
-    images: [img('1505740420928-5e560c06d30e'), img('1595341888016-a392ef81d398')],
+    images: [img('1505740420928-5e560c06d30e'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Birkenstock Arizona Sandals',
@@ -321,7 +321,7 @@ const seedProducts = [
     rating: 4.7,
     brand: 'Birkenstock',
     tags: ['sandals', 'comfort', 'birkenstock'],
-    images: [img('1603487748937-0b9e1a7b1c0e'), img('1514986879072-0383a079256c')],
+    images: [img('1603487748937-0b9e1a7b1c0e'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'ASICS Gel-Kayano 31',
@@ -335,7 +335,7 @@ const seedProducts = [
     rating: 4.8,
     brand: 'ASICS',
     tags: ['running', 'stability', 'asics'],
-    images: [img('1606107557012-7b9e1a7b1c0e'), img('1542291026-7eec264c27ff')],
+    images: [img('1606107557012-7b9e1a7b1c0e'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Home & Living (6) ———
@@ -354,8 +354,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1522771739844-6a9f6d5f14af'),
-      img('1631049307264-da0ec9d70304'),
-      img('1593359744-617612e202e8'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -371,7 +371,7 @@ const seedProducts = [
     brand: 'Dyson',
     tags: ['vacuum', 'cordless', 'cleaning'],
     featured: true,
-    images: [img('1558317374-067fb5f4a0b4'), img('1527864550417-7fd91fda51b7')],
+    images: [img('1558317374-067fb5f4a0b4'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'KitchenAid Artisan Stand Mixer',
@@ -385,7 +385,7 @@ const seedProducts = [
     rating: 4.8,
     brand: 'KitchenAid',
     tags: ['mixer', 'baking', 'kitchen'],
-    images: [img('1521572163474-6864f9cf17ab'), img('1556911220-e15b29be8c8f')],
+    images: [img('1521572163474-6864f9cf17ab'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Adairs Velvet Cushion Cover',
@@ -399,7 +399,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Adairs',
     tags: ['cushion', 'decor', 'living-room'],
-    images: [img('1595777453413-55c7a0c4b5b0'), img('1555041469-a586c61ea9bc')],
+    images: [img('1595777453413-55c7a0c4b5b0'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Breville Barista Express Coffee Machine',
@@ -416,8 +416,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1514228742587-6b1558fcca3d'),
-      img('1542272604-787c683553e8'),
-      img('1509042239860-f550ce710b93'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -432,7 +432,7 @@ const seedProducts = [
     rating: 4.2,
     brand: 'Home Collective',
     tags: ['kitchen', 'serving', 'bamboo'],
-    images: [img('1556911220-e15b29be8c8f'), img('1600585154340-be6161a56a0c')],
+    images: [img('1556911220-e15b29be8c8f'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Beauty (6) ———
@@ -451,8 +451,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1556228578-8c89e6adf883'),
-      img('1571875257727-256c39f2b0b0'),
-      img('1522335789202-aabd1fc01bc9'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -468,7 +468,7 @@ const seedProducts = [
     brand: 'Mecca',
     tags: ['sunscreen', 'spf50', 'skincare'],
     featured: true,
-    images: [img('1556228578-8c89e6adf883'), img('1596755080619-7b9e1a7b1c0e')],
+    images: [img('1556228578-8c89e6adf883'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'GHD Platinum+ Styler',
@@ -482,7 +482,7 @@ const seedProducts = [
     rating: 4.7,
     brand: 'GHD',
     tags: ['hair', 'styler', 'ghd'],
-    images: [img('1542291026-7eec264c27ff'), img('1522335789202-aabd1fc01bc9')],
+    images: [img('1542291026-7eec264c27ff'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Frank Body Original Coffee Scrub',
@@ -496,7 +496,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Frank Body',
     tags: ['body-scrub', 'coffee', 'skincare'],
-    images: [img('1571875257727-256c39f2b0b0'), img('1556228578-8c89e6adf883')],
+    images: [img('1571875257727-256c39f2b0b0'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Charlotte Tilbury Pillow Talk Lipstick',
@@ -510,7 +510,7 @@ const seedProducts = [
     rating: 4.9,
     brand: 'Charlotte Tilbury',
     tags: ['lipstick', 'makeup', 'nude'],
-    images: [img('1596462502278-27bfd403348e'), img('1522335789202-aabd1fc01bc9')],
+    images: [img('1596462502278-27bfd403348e'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Jurlique Rosewater Balancing Mist',
@@ -524,7 +524,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Jurlique',
     tags: ['mist', 'rosewater', 'hydrating'],
-    images: [img('1571875257727-256c39f2b0b0'), img('1556228578-8c89e6adf883')],
+    images: [img('1571875257727-256c39f2b0b0'), img('1544244015-0df4b3ffc6b0')],
   }),
 
   // ——— Sports (6) ———
@@ -543,8 +543,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1574629810360-7efbbe195018'),
-      img('1461896836934-ffe607ba8211'),
-      img('1579952363873-27f3bade9fcc'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -559,7 +559,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Speedo',
     tags: ['swimming', 'swimwear', 'speedo'],
-    images: [img('1530549383286-619b64daaedf'), img('1571902943202-097ec72e8818')],
+    images: [img('1530549383286-619b64daaedf'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Lululemon Align High-Rise Leggings',
@@ -574,7 +574,7 @@ const seedProducts = [
     brand: 'Lululemon',
     tags: ['leggings', 'yoga', 'activewear'],
     featured: true,
-    images: [img('1549298916-b41d501d3772'), img('1518317374-067fb5f4a0b4')],
+    images: [img('1549298916-b41d501d3772'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Wilson Pro Staff Tennis Racket',
@@ -588,7 +588,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Wilson',
     tags: ['tennis', 'racket', 'wilson'],
-    images: [img('1522771739844-6a9f6d5f14af'), img('1554068865-24cecd4e8f2f')],
+    images: [img('1522771739844-6a9f6d5f14af'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Rip Curl Dawn Patrol Wetsuit 3/2',
@@ -602,7 +602,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Rip Curl',
     tags: ['surf', 'wetsuit', 'rip-curl'],
-    images: [img('1556911220-e15b29be8c8f'), img('1531722569936-825d0dd81660')],
+    images: [img('1556911220-e15b29be8c8f'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Yeti Rambler 26oz Water Bottle',
@@ -616,7 +616,7 @@ const seedProducts = [
     rating: 4.8,
     brand: 'Yeti',
     tags: ['water-bottle', 'insulated', 'outdoor'],
-    images: [img('1602143407151-7111542de6e8'), img('1514228742587-6b1558fcca3d')],
+    images: [img('1602143407151-7111542de6e8'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Gaming (6) ———
@@ -635,8 +635,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1606144048004-725393cd6f1f'),
-      img('1556228578-8c89e6adf883'),
-      img('1574629810360-7efbbe195018'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -651,7 +651,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Microsoft',
     tags: ['xbox', 'controller', 'gaming'],
-    images: [img('1606144048004-725393cd6f1f'), img('1606144048004-725393cd6f1f')],
+    images: [img('1606144048004-725393cd6f1f'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Razer BlackWidow V4 Mechanical Keyboard',
@@ -665,7 +665,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Razer',
     tags: ['keyboard', 'mechanical', 'rgb'],
-    images: [img('1627123424574-724758594e93'), img('1553062407-98aebc8ae697')],
+    images: [img('1627123424574-724758594e93'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Nintendo Switch OLED Model',
@@ -680,7 +680,7 @@ const seedProducts = [
     brand: 'Nintendo',
     tags: ['nintendo', 'switch', 'portable'],
     featured: true,
-    images: [img('1523275335684-37898b6baf30'), img('1606144048004-725393cd6f1f')],
+    images: [img('1523275335684-37898b6baf30'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'SteelSeries Arctis Nova 7 Headset',
@@ -694,7 +694,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'SteelSeries',
     tags: ['headset', 'wireless', 'gaming'],
-    images: [img('1571875257727-256c39f2b0b0'), img('1505740420928-5e560c06d30e')],
+    images: [img('1571875257727-256c39f2b0b0'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Secretlab Titan Evo Gaming Chair',
@@ -708,7 +708,7 @@ const seedProducts = [
     rating: 4.7,
     brand: 'Secretlab',
     tags: ['chair', 'ergonomic', 'gaming'],
-    images: [img('1522335789202-aabd1fc01bc9'), img('1527864550417-7fd91fda51b7')],
+    images: [img('1522335789202-aabd1fc01bc9'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Accessories (6) ———
@@ -727,8 +727,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1627123424574-724758594e93'),
-      img('1553062407-98aebc8ae697'),
-      img('1530549383286-619b64daaedf'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -743,7 +743,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Ray-Ban',
     tags: ['sunglasses', 'aviator', 'uv'],
-    images: [img('1602143407151-7111542de6e8'), img('1511499767152-7b9e1a7b1c0e')],
+    images: [img('1602143407151-7111542de6e8'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Fossil Gen 6 Leather Watch Band',
@@ -757,7 +757,7 @@ const seedProducts = [
     rating: 4.3,
     brand: 'Fossil',
     tags: ['watch', 'strap', 'leather'],
-    images: [img('1523275335684-37898b6baf30'), img('1555041469-a586c61ea9bc')],
+    images: [img('1523275335684-37898b6baf30'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Herschel Little America Backpack',
@@ -771,7 +771,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Herschel',
     tags: ['backpack', 'laptop', 'travel'],
-    images: [img('1553062407-98aebc8ae697'), img('1509042239860-f550ce710b93')],
+    images: [img('1553062407-98aebc8ae697'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Apple AirTag 4-Pack',
@@ -785,7 +785,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Apple',
     tags: ['airtag', 'tracker', 'apple'],
-    images: [img('1625948514771-834ca8c8e0c8'), img('1523275335684-37898b6baf30')],
+    images: [img('1625948514771-834ca8c8e0c8'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Kathmandu Convertible Travel Belt Bag',
@@ -799,7 +799,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Kathmandu',
     tags: ['belt-bag', 'travel', 'outdoor'],
-    images: [img('1553062407-98aebc8ae697'), img('1484704849700-f032a568e944')],
+    images: [img('1553062407-98aebc8ae697'), img('1505740420928-5e560c06d30e')],
   }),
 
   // ——— Groceries (6) ———
@@ -818,8 +818,8 @@ const seedProducts = [
     featured: true,
     images: [
       img('1583394838336-acd977736f90'),
-      img('1556911220-e15b29be8c8f'),
-      img('1609091838523-d2e9abb005d9'),
+      img('1544244015-0df4b3ffc6b0'),
+      img('1505740420928-5e560c06d30e'),
     ],
   }),
   product({
@@ -835,7 +835,7 @@ const seedProducts = [
     brand: "Arnott's",
     tags: ['tim-tam', 'chocolate', 'biscuits'],
     featured: true,
-    images: [img('1561154464-82e9adf32764'), img('1551028719-00167b16eac5')],
+    images: [img('1561154464-82e9adf32764'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Coles Australian Extra Virgin Olive Oil 1L',
@@ -849,7 +849,7 @@ const seedProducts = [
     rating: 4.4,
     brand: 'Coles',
     tags: ['olive-oil', 'pantry', 'cooking'],
-    images: [img('1474979266404-7b9e1a7b1c0e'), img('1556911220-e15b29be8c8f')],
+    images: [img('1474979266404-7b9e1a7b1c0e'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Bundaberg Ginger Beer 4-Pack',
@@ -863,7 +863,7 @@ const seedProducts = [
     rating: 4.8,
     brand: 'Bundaberg',
     tags: ['ginger-beer', 'drinks', 'queensland'],
-    images: [img('1434389676629-aa8d5c0e5c0a'), img('1602143407151-7111542de6e8')],
+    images: [img('1434389676629-aa8d5c0e5c0a'), img('1544244015-0df4b3ffc6b0')],
   }),
   product({
     title: 'Barossa Valley Shiraz 750ml',
@@ -877,7 +877,7 @@ const seedProducts = [
     rating: 4.6,
     brand: 'Barossa Estate',
     tags: ['wine', 'shiraz', 'barossa'],
-    images: [img('1515372039744-b8f02a3ae446'), img('1496747610176-4132228b31b2')],
+    images: [img('1515372039744-b8f02a3ae446'), img('1505740420928-5e560c06d30e')],
   }),
   product({
     title: 'Macro Organic Free-Range Eggs 12 Pack',
@@ -891,7 +891,7 @@ const seedProducts = [
     rating: 4.5,
     brand: 'Macro',
     tags: ['eggs', 'organic', 'dairy'],
-    images: [img('1541099649105-f69ad21f3246'), img('1595950653102-6c9ebe24f8bd')],
+    images: [img('1541099649105-f69ad21f3246'), img('1544244015-0df4b3ffc6b0')],
   }),
 ];
 
